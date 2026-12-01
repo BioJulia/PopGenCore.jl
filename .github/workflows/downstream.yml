@@ -13,7 +13,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        julia-version: [1]
+        julia-version:
+          - '1.10'
+          - '1.11'
+          - '1.12'
         package:
           - {user: BioJulia, repo: PopGen.jl, group: downstream}
           - {user: pdimens, repo: PopGenSims.jl, group: downstream}
